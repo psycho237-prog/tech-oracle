@@ -1,8 +1,9 @@
 # 🦾 Tech Oracle
 
-Autonomous intelligence hub. [Latest Report (2026-12-09)](./reports/2026-12-09.md)
+Autonomous intelligence hub. [Latest Report (2026-12-10)](./reports/2026-12-10.md)
 
 ## 🗄️ Archives
+- [2026-12-10](./reports/2026-12-10.md)
 - [2026-12-09](./reports/2026-12-09.md)
 - [2026-12-08](./reports/2026-12-08.md)
 - [2026-12-07](./reports/2026-12-07.md)
@@ -12,4 +13,3 @@ Autonomous intelligence hub. [Latest Report (2026-12-09)](./reports/2026-12-09.m
 - [2026-12-03](./reports/2026-12-03.md)
 - [2026-12-02](./reports/2026-12-02.md)
 - [2026-11-30](./reports/2026-11-30.md)
-- [2026-11-29](./reports/2026-11-29.md)
